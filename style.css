@@ -1,0 +1,77 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f6f9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.app{
+  width:360px;
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+  text-align:center;
+}
+
+.timer h2{
+  font-size:48px;
+  margin:10px 0;
+  color:#e74c3c;
+}
+
+#mode{ font-size:14px; color:#666; }
+
+button{
+  padding:6px 10px;
+  margin:5px;
+  border:none;
+  border-radius:6px;
+  background:#e74c3c;
+  color:#fff;
+  cursor:pointer;
+}
+
+button:hover{ opacity:.9; }
+
+input{
+  width:65%;
+  padding:6px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+  margin-top:8px;
+}
+
+li{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#f1f1f1;
+  padding:6px;
+  margin:5px 0;
+  border-radius:6px;
+}
+
+li.done span{
+  text-decoration:line-through;
+  color:gray;
+}
+
+.delete{
+  background:#555;
+  padding:3px 6px;
+  font-size:12px;
+}
+
+.stats{
+  margin-top:10px;
+  font-weight:bold;
+}

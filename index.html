@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pomodoro Productivity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>Pomodoro Productivity App</h1>
+  <div class="timer">
+    <h2 id="time">25:00</h2>
+    <p id="mode">Work Time</p>
+    <div>
+      <button onclick="start()">Start</button>
+      <button onclick="pause()">Pause</button>
+      <button onclick="reset()">Reset</button>
+    </div>
+  </div>
+  <div class="tasks">
+    <input id="taskInput" placeholder="Add task...">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </div>
+  <div class="stats">
+    <p>Sessions: <span id="sessions">0</span></p>
+    <p>Total Focus: <span id="focus">0</span> mins</p>
+    <p>Completed Tasks: <span id="doneCount">0</span></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
